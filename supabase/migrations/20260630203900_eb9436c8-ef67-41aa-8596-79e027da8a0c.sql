@@ -1,0 +1,7 @@
+
+ALTER TABLE public.plataforma_vendas
+  ADD COLUMN IF NOT EXISTS comprador TEXT,
+  ADD COLUMN IF NOT EXISTS id_comprador TEXT,
+  ADD COLUMN IF NOT EXISTS tipo_venda TEXT,
+  ADD COLUMN IF NOT EXISTS vendedor TEXT,
+  ADD COLUMN IF NOT EXISTS situacao TEXT;

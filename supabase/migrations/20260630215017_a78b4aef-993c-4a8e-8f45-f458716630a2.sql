@@ -1,0 +1,1 @@
+ALTER TYPE public.plataforma_kind ADD VALUE IF NOT EXISTS 'closefans-telegram';
